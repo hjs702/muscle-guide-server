@@ -1,0 +1,140 @@
+{
+  "id": "barbell-curl",
+  "status": "published",
+  "public": {
+    "name": "바벨 컬",
+    "aliases": [
+      "바벨 들어 팔꿈치 굽히기",
+      "바벨 바이셉스 컬",
+      "바이셉스 컬",
+      "이두 컬",
+      "Barbell Curl",
+      "Biceps Curl"
+    ],
+    "muscleGroup": "arms",
+    "primaryEquipment": "barbell",
+    "requiredEquipment": [
+      "바벨"
+    ],
+    "summary": "선 자세에서 팔꿈치를 굽혀 바벨을 몸 쪽으로 들어 올리는 위팔 앞쪽 운동",
+    "steps": [
+      {
+        "title": "서기",
+        "body": "바벨을 들고 발을 어깨너비로 벌려 섭니다. 허리는 곧게 편 상태를 유지합니다."
+      },
+      {
+        "title": "바벨 잡기",
+        "body": "손바닥이 앞을 향하게 바벨을 어깨너비로 잡고, 팔을 내려 바벨을 허벅지 앞에 둡니다."
+      },
+      {
+        "title": "들어 올리기",
+        "body": "팔꿈치를 몸 옆에 붙인 채 굽혀서 바벨을 어깨 쪽으로 당겨 올립니다."
+      },
+      {
+        "title": "내리기",
+        "body": "천천히 팔꿈치를 펴서 시작 자세로 내립니다."
+      }
+    ],
+    "cautions": [
+      "몸의 반동을 이용해 들어 올리지 않습니다.",
+      "가슴과 상체는 움직이지 않고 팔만 움직입니다."
+    ],
+    "thumbnail": {
+      "src": "/media/barbell-curl/thumb.webp",
+      "alt": "선 자세에서 바벨을 어깨 쪽으로 들어 올린 모습"
+    },
+    "media": [
+      {
+        "type": "image",
+        "role": "start",
+        "src": "/media/barbell-curl/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "바벨을 어깨너비로 잡고 팔을 내린 채 선 모습",
+        "caption": "시작 자세: 바벨을 어깨너비로 잡고 팔을 내립니다.",
+        "order": 1
+      },
+      {
+        "type": "image",
+        "role": "end",
+        "src": "/media/barbell-curl/end.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "팔꿈치를 굽혀 바벨을 어깨 가까이 들어 올린 모습",
+        "caption": "끝 자세: 팔꿈치를 몸 옆에 붙인 채 바벨을 어깨 쪽으로 들어 올립니다.",
+        "order": 2
+      },
+      {
+        "type": "video",
+        "role": "demo",
+        "src": "/media/barbell-curl/demo.mp4",
+        "poster": "/media/barbell-curl/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "국민체력100 ‘바벨 들어 팔꿈치 굽히기’ 시연 영상",
+        "caption": "국민체력100 시연 영상(약 1분, 소리 있음). 마지막에 덤벨로 같은 운동을 하는 모습이 나옵니다.",
+        "order": 3
+      }
+    ],
+    "sources": [
+      {
+        "title": "국민체력100 운동처방 동영상 ‘바벨 들어 팔꿈치 굽히기’",
+        "publisher": "국민체육진흥공단",
+        "url": "https://www.youtube.com/watch?v=38Ut4YtRKbo",
+        "usedFor": "수행 순서, 반동 쓰지 않기(영상 자막), 시작·끝 자세 이미지, 동작 영상",
+        "license": "공공누리 제1유형(출처표시)"
+      },
+      {
+        "title": "Bicep Curl (barbell)",
+        "publisher": "American Council on Exercise(ACE) Exercise Library",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/",
+        "usedFor": "그립 너비와 손바닥 방향, 팔꿈치 위치, 상체 고정"
+      }
+    ],
+    "reviewedAt": "2026-12-05"
+  },
+  "internal": {
+    "author": "Claude Code(AI) 초안",
+    "reviewer": "한재성",
+    "usageBasis": [
+      "국민체력100 영상·영상 갈무리 이미지: 공공누리 제1유형(출처표시, 변경 허용). 원본 0AUDLJ08S_00225.mp4를 다시 인코딩하고 28.5초·30.0초 장면을 잘라 사용.",
+      "ACE: 저작권 보호 자료. 사실 정보만 참고해 새로 작성."
+    ],
+    "basis": {
+      "steps": [
+        [
+          "국민체력100 1단계"
+        ],
+        [
+          "ACE 70"
+        ],
+        [
+          "국민체력100 2단계",
+          "ACE 70"
+        ],
+        [
+          "ACE 70"
+        ]
+      ],
+      "cautions": [
+        [
+          "국민체력100 Tip"
+        ],
+        [
+          "ACE 70"
+        ]
+      ]
+    },
+    "reviewNotes": [
+      "호흡 안내는 두 출처 모두 이 종목에 따로 적지 않아 넣지 않음."
+    ],
+    "history": [
+      {
+        "date": "2026-10-21",
+        "change": "초안 작성",
+        "by": "Claude Code"
+      }
+    ],
+    "withdrawnReason": null
+  }
+}

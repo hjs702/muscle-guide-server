@@ -1,0 +1,16 @@
+{
+  "name": "@muscle-guide/server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "공개 운동 데이터 API와 오류 제보 접수",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch-path=src --watch-path=data src/index.js --preview",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@muscle-guide/shared": "file:../shared",
+    "express": "^5.3.0"
+  }
+}

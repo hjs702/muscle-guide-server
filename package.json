@@ -1,0 +1,13 @@
+{
+  "name": "muscle-guide-server-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["shared", "server"],
+  "scripts": {
+    "data:build": "node server/scripts/build-data.js",
+    "data:check": "node server/scripts/build-data.js --check",
+    "start": "npm run start --workspace=server"
+  },
+  "engines": { "node": ">=20.19" }
+}

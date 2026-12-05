@@ -1,0 +1,7 @@
+node_modules/
+server/data/reports.jsonl
+server/data/exercises.preview.json
+.env
+.env.*
+!.env.example
+.DS_Store

@@ -1,0 +1,10 @@
+{
+  "name": "@muscle-guide/shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "홈·목록·상세와 서버가 함께 쓰는 분류 값과 검색 규칙",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  }
+}

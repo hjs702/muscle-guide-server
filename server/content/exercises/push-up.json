@@ -1,0 +1,156 @@
+{
+  "id": "push-up",
+  "status": "published",
+  "public": {
+    "name": "푸시업",
+    "aliases": [
+      "팔굽혀펴기",
+      "팔 굽혀 펴기",
+      "Push-up",
+      "Push up"
+    ],
+    "muscleGroup": "chest",
+    "primaryEquipment": "bodyweight",
+    "requiredEquipment": [
+      "운동 매트"
+    ],
+    "summary": "엎드린 자세에서 몸을 일직선으로 유지한 채 팔꿈치를 굽혔다 펴는 맨몸 가슴 운동",
+    "steps": [
+      {
+        "title": "손 짚기",
+        "body": "매트에 엎드려 손바닥을 어깨너비로 바닥에 짚습니다. 어깨가 손 바로 위에 오게 합니다."
+      },
+      {
+        "title": "시작 자세 잡기",
+        "body": "무릎을 펴고 발끝으로 버텨 머리부터 발끝까지 몸을 곧게 폅니다."
+      },
+      {
+        "title": "내려가기",
+        "body": "몸을 곧게 유지한 채 팔꿈치를 굽혀 가슴이 바닥에 거의 닿을 때까지 천천히 내려갑니다."
+      },
+      {
+        "title": "올라오기",
+        "body": "바닥을 밀어내듯 팔을 펴서 시작 자세로 돌아옵니다."
+      }
+    ],
+    "cautions": [
+      "몸이 항상 일직선이 되게 합니다. 허리가 처지거나 엉덩이가 솟지 않게 합니다.",
+      "머리는 몸과 일직선으로 두고 고개를 들거나 떨구지 않습니다.",
+      "몸을 바닥으로 떨어뜨리듯 내려가거나 튕기듯 올라오지 않습니다.",
+      "처음이거나 힘이 부족하면 무릎을 바닥에 대고 실시합니다."
+    ],
+    "thumbnail": {
+      "src": "/media/push-up/thumb.webp",
+      "alt": "엎드려 팔꿈치를 굽히고 가슴을 바닥 가까이 내린 모습"
+    },
+    "media": [
+      {
+        "type": "image",
+        "role": "start",
+        "src": "/media/push-up/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "매트에 손을 짚고 팔을 편 채 몸을 곧게 버틴 모습",
+        "caption": "시작 자세: 팔을 펴고 머리부터 발끝까지 몸을 곧게 폅니다.",
+        "order": 1
+      },
+      {
+        "type": "image",
+        "role": "end",
+        "src": "/media/push-up/end.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "팔꿈치를 굽혀 가슴을 바닥 가까이 내린 모습",
+        "caption": "끝 자세: 몸을 곧게 유지한 채 가슴이 바닥 가까이 오도록 내려갑니다.",
+        "order": 2
+      },
+      {
+        "type": "video",
+        "role": "demo",
+        "src": "/media/push-up/demo.mp4",
+        "poster": "/media/push-up/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "국민체력100 ‘팔굽혀펴기’ 시연 영상",
+        "caption": "국민체력100 시연 영상(약 1분, 소리 있음). 무릎을 대고 하는 방법과 짐볼·테이블을 이용한 응용 동작이 이어서 나옵니다.",
+        "order": 3
+      }
+    ],
+    "sources": [
+      {
+        "title": "국민체력100 운동처방 동영상 ‘팔굽혀펴기’",
+        "publisher": "국민체육진흥공단",
+        "url": "https://www.youtube.com/watch?v=sMg6GG14m10",
+        "usedFor": "수행 순서, 몸 일직선 유지, 무릎 대고 하기(영상 자막), 시작·끝 자세 이미지, 동작 영상",
+        "license": "공공누리 제1유형(출처표시)"
+      },
+      {
+        "title": "Push-up",
+        "publisher": "American Council on Exercise(ACE) Exercise Library",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/",
+        "usedFor": "손 너비와 위치, 내려가는 깊이, 머리 정렬, 바닥을 밀어내는 동작"
+      },
+      {
+        "title": "Video: Modified pushup",
+        "publisher": "Mayo Clinic",
+        "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/modified-pushup/vid-20084674",
+        "usedFor": "급하게 떨어지거나 튕기지 않기"
+      }
+    ],
+    "reviewedAt": "2026-12-05"
+  },
+  "internal": {
+    "author": "Claude Code(AI) 초안",
+    "reviewer": "한재성",
+    "usageBasis": [
+      "국민체력100 영상·영상 갈무리 이미지: 공공누리 제1유형(출처표시, 변경 허용). 원본 0AUDLJ08S_00248.mp4를 다시 인코딩하고 24.0초·22.5초 장면을 잘라 사용.",
+      "ACE·Mayo Clinic: 저작권 보호 자료. 사실 정보만 참고해 새로 작성."
+    ],
+    "basis": {
+      "steps": [
+        [
+          "ACE Step 2"
+        ],
+        [
+          "국민체력100 1단계",
+          "ACE Step 2"
+        ],
+        [
+          "국민체력100 2단계",
+          "ACE Step 3"
+        ],
+        [
+          "ACE Step 4"
+        ]
+      ],
+      "cautions": [
+        [
+          "국민체력100 Tip",
+          "ACE Step 3·4"
+        ],
+        [
+          "ACE Step 2·3"
+        ],
+        [
+          "Mayo"
+        ],
+        [
+          "국민체력100 무릎대고 실시",
+          "Mayo"
+        ]
+      ]
+    },
+    "reviewNotes": [
+      "국민체력100 POINT(짐볼은 가슴 상부, 테이블은 가슴 하부 발달)는 효과 표현이라 쓰지 않음.",
+      "손 너비: ACE는 어깨너비, Mayo(무릎 푸시업)는 어깨너비보다 약간 넓게. ACE 기준을 따름."
+    ],
+    "history": [
+      {
+        "date": "2026-10-21",
+        "change": "초안 작성",
+        "by": "Claude Code"
+      }
+    ],
+    "withdrawnReason": null
+  }
+}

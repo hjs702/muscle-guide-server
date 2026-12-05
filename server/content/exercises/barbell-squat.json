@@ -1,0 +1,170 @@
+{
+  "id": "barbell-squat",
+  "status": "published",
+  "public": {
+    "name": "바벨 스쿼트",
+    "aliases": [
+      "앉았다 일어서기(바벨)",
+      "바벨 앉았다 일어서기",
+      "백 스쿼트",
+      "바벨 백 스쿼트",
+      "Barbell Squat",
+      "Back Squat"
+    ],
+    "muscleGroup": "legs",
+    "primaryEquipment": "barbell",
+    "requiredEquipment": [
+      "바벨",
+      "원판",
+      "스쿼트 랙"
+    ],
+    "summary": "바벨을 어깨에 걸치고 의자에 앉듯 엉덩이와 무릎을 굽혔다 펴는 하체 운동",
+    "steps": [
+      {
+        "title": "랙 높이 맞추기",
+        "body": "스쿼트 랙의 거치대를 어깨보다 조금 낮은 높이에 맞추고 바벨을 올려 둡니다."
+      },
+      {
+        "title": "바벨 걸치기",
+        "body": "바 아래로 들어가 바벨을 목 뒤 등 윗부분에 걸치고, 손은 어깨너비보다 넓게 잡습니다."
+      },
+      {
+        "title": "서기",
+        "body": "바벨을 랙에서 들어 올려 뒤로 물러난 다음, 발을 어깨너비로 벌리고 섭니다."
+      },
+      {
+        "title": "몸통 고정하기",
+        "body": "배꼽을 끌어당기는 느낌으로 배에 힘을 주고, 가슴을 펴서 안정된 자세를 유지합니다."
+      },
+      {
+        "title": "앉기",
+        "body": "발목·무릎·엉덩관절(고관절)을 함께 굽혀 의자에 앉듯 반 정도 앉습니다."
+      },
+      {
+        "title": "일어서기",
+        "body": "발바닥으로 바닥을 밀어 시작 자세로 일어섭니다."
+      }
+    ],
+    "cautions": [
+      "무릎이 발가락 끝 선보다 앞으로 나오지 않게 주의합니다.",
+      "등을 곧게 펴고 가슴을 든 자세를 동작 내내 유지합니다.",
+      "무거운 무게보다 빈 봉으로 정확한 자세를 먼저 익힙니다."
+    ],
+    "thumbnail": {
+      "src": "/media/barbell-squat/thumb.webp",
+      "alt": "바벨을 어깨에 걸치고 무릎과 엉덩이를 굽혀 앉은 모습"
+    },
+    "media": [
+      {
+        "type": "image",
+        "role": "start",
+        "src": "/media/barbell-squat/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "바벨을 어깨에 걸치고 발을 어깨너비로 벌려 선 모습",
+        "caption": "시작 자세: 바벨을 어깨에 걸치고 발을 어깨너비로 벌려 섭니다.",
+        "order": 1
+      },
+      {
+        "type": "image",
+        "role": "end",
+        "src": "/media/barbell-squat/end.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "바벨을 어깨에 걸친 채 의자에 앉듯 무릎과 엉덩이를 굽힌 모습",
+        "caption": "끝 자세: 의자에 앉듯 엉덩이를 뒤로 빼며 반 정도 앉습니다.",
+        "order": 2
+      },
+      {
+        "type": "video",
+        "role": "demo",
+        "src": "/media/barbell-squat/demo.mp4",
+        "poster": "/media/barbell-squat/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "국민체력100 ‘바벨 앉았다 일어서기’ 시연 영상",
+        "caption": "국민체력100 시연 영상(약 1분, 소리 있음). 앞모습과 옆모습으로 같은 동작을 보여 줍니다.",
+        "order": 3
+      }
+    ],
+    "sources": [
+      {
+        "title": "국민체력100 운동처방 동영상 ‘바벨 앉았다 일어서기’",
+        "publisher": "국민체육진흥공단",
+        "url": "https://www.youtube.com/watch?v=rSuLNT9nJbo",
+        "usedFor": "발 너비, 몸통 고정, 앉는 깊이, 무릎 주의사항(영상 자막), 시작·끝 자세 이미지, 동작 영상",
+        "license": "공공누리 제1유형(출처표시)"
+      },
+      {
+        "title": "Back Squat",
+        "publisher": "American Council on Exercise(ACE) Exercise Library",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/11/back-squat/",
+        "usedFor": "랙 높이, 바벨 위치와 그립, 랙에서 물러나기, 등과 가슴 자세, 일어서는 방법"
+      },
+      {
+        "title": "건강상식 - 스쿼트 안전 필수 체크 (출처: 스포츠안전재단)",
+        "publisher": "인천광역시 제물포구 보건소",
+        "url": "https://www.jemulpo.go.kr/clinic/bbs/bbsMsgDetail.do?msg_seq=705&bcd=clinic_sense&pgno=17",
+        "usedFor": "빈 봉으로 자세 먼저 익히기"
+      }
+    ],
+    "reviewedAt": "2026-12-05"
+  },
+  "internal": {
+    "author": "Claude Code(AI) 초안",
+    "reviewer": "한재성",
+    "usageBasis": [
+      "국민체력100 영상·영상 갈무리 이미지: 공공누리 제1유형(출처표시, 변경 허용). 원본 0AUDLJ08S_00213.mp4를 다시 인코딩하고 7.5초·6.0초 장면을 잘라 사용.",
+      "ACE: 저작권 보호 자료. 사실 정보만 참고해 새로 작성.",
+      "제물포구 보건소 게시물: 공공누리 제1·4유형 표시가 함께 있고 제3자(스포츠안전재단) 자료라 문장을 옮기지 않고 사실만 참고함."
+    ],
+    "basis": {
+      "steps": [
+        [
+          "ACE 11"
+        ],
+        [
+          "ACE 11"
+        ],
+        [
+          "ACE 11",
+          "국민체력100 1단계(발 너비)"
+        ],
+        [
+          "국민체력100 1단계",
+          "ACE 11(가슴)"
+        ],
+        [
+          "국민체력100 2단계"
+        ],
+        [
+          "ACE 11"
+        ]
+      ],
+      "cautions": [
+        [
+          "국민체력100 Tip"
+        ],
+        [
+          "ACE 11"
+        ],
+        [
+          "스포츠안전재단(제물포구 보건소 게시)"
+        ]
+      ]
+    },
+    "reviewNotes": [
+      "[검토 필수] 국민체력100 Tip ‘무릎이 발가락 끝 선보다 앞으로 나오지 않게’는 공식 출처 문구라 그대로 실었음. 그러나 NSCA 학술지 연구(Fry et al., 2003, J Strength Cond Res 17(4):629-633)와 ACE 블로그(2014 ‘6 Workout Rules to Ignore’)는 무릎이 발끝을 넘는 것을 일률적으로 금지하면 엉덩이·허리 부담이 커질 수 있다고 봄. 반 정도 앉는 국민체력100 방식에서는 큰 문제가 없을 수 있으나, 운동지도 전문가가 문구 유지 여부를 판단해야 함.",
+      "앉는 깊이: ACE는 엉덩이가 무릎보다 낮게(상급), NSCA 발췌는 허벅지가 바닥과 평행, 국민체력100은 반 정도. 초보자 대상이므로 국민체력100을 따름.",
+      "발 너비: ACE는 어깨너비보다 조금 넓게, 국민체력100은 어깨너비. 국민체력100을 따름."
+    ],
+    "history": [
+      {
+        "date": "2026-10-21",
+        "change": "초안 작성",
+        "by": "Claude Code"
+      }
+    ],
+    "withdrawnReason": null
+  }
+}

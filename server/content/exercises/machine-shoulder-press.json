@@ -1,0 +1,133 @@
+{
+  "id": "machine-shoulder-press",
+  "status": "published",
+  "public": {
+    "name": "머신 숄더 프레스",
+    "aliases": [
+      "앉아서 위로 밀기",
+      "숄더 프레스 머신",
+      "숄더 프레스",
+      "Machine Shoulder Press",
+      "Shoulder Press"
+    ],
+    "muscleGroup": "shoulders",
+    "primaryEquipment": "machine",
+    "requiredEquipment": [
+      "숄더 프레스 머신"
+    ],
+    "summary": "머신에 앉아 손잡이를 머리 위로 밀어 올리는 어깨 운동",
+    "steps": [
+      {
+        "title": "앉기",
+        "body": "머신에 앉아 손잡이를 잡고 허리를 곧게 세워 바르게 앉습니다."
+      },
+      {
+        "title": "밀어 올리기",
+        "body": "숨을 내쉬며 팔을 위로 뻗어 손잡이를 들어 올립니다."
+      },
+      {
+        "title": "내리기",
+        "body": "숨을 들이마시며 손잡이를 천천히 시작 위치로 내립니다."
+      }
+    ],
+    "cautions": [
+      "팔을 들어 올렸을 때 목이 앞으로 나오지 않게 합니다.",
+      "숨을 참지 말고, 동작을 부드럽게 조절합니다."
+    ],
+    "thumbnail": {
+      "src": "/media/machine-shoulder-press/thumb.webp",
+      "alt": "머신에 앉아 손잡이를 머리 위로 밀어 올린 모습"
+    },
+    "media": [
+      {
+        "type": "image",
+        "role": "start",
+        "src": "/media/machine-shoulder-press/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "숄더 프레스 머신에 앉아 손잡이를 어깨 위쪽에서 잡은 모습",
+        "caption": "시작 자세: 허리를 곧게 세우고 앉아 손잡이를 잡습니다.",
+        "order": 1
+      },
+      {
+        "type": "image",
+        "role": "end",
+        "src": "/media/machine-shoulder-press/end.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "팔을 위로 뻗어 손잡이를 머리 위로 밀어 올린 모습",
+        "caption": "끝 자세: 팔을 위로 뻗어 손잡이를 밀어 올립니다.",
+        "order": 2
+      },
+      {
+        "type": "video",
+        "role": "demo",
+        "src": "/media/machine-shoulder-press/demo.mp4",
+        "poster": "/media/machine-shoulder-press/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "국민체력100 ‘앉아서 위로 밀기’ 시연 영상",
+        "caption": "국민체력100 시연 영상(약 1분, 소리 있음). 화면 자막으로 수행 순서와 Tip이 나옵니다.",
+        "order": 3
+      }
+    ],
+    "sources": [
+      {
+        "title": "국민체력100 운동처방 동영상 ‘앉아서 위로 밀기’",
+        "publisher": "국민체육진흥공단",
+        "url": "https://www.youtube.com/watch?v=tVuFEWtCV9w",
+        "usedFor": "수행 순서, 목이 앞으로 나오지 않기(영상 자막), 시작·끝 자세 이미지, 동작 영상",
+        "license": "공공누리 제1유형(출처표시)"
+      },
+      {
+        "title": "Strength training: How-to video collection",
+        "publisher": "Mayo Clinic",
+        "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/strength-training/art-20046031",
+        "usedFor": "힘을 쓸 때 내쉬고 돌아올 때 들이마시는 호흡, 숨 참지 않기"
+      }
+    ],
+    "reviewedAt": "2026-12-05"
+  },
+  "internal": {
+    "author": "Claude Code(AI) 초안",
+    "reviewer": "한재성",
+    "usageBasis": [
+      "국민체력100 영상·영상 갈무리 이미지: 공공누리 제1유형(출처표시, 변경 허용). 원본 0AUDLJ08S_00205.mp4를 다시 인코딩하고 39.0초·42.0초 장면을 잘라 사용.",
+      "Mayo Clinic: 저작권 보호 자료. 사실 정보만 참고해 새로 작성."
+    ],
+    "basis": {
+      "steps": [
+        [
+          "국민체력100 1단계"
+        ],
+        [
+          "국민체력100 2단계",
+          "Mayo(호흡 일반)"
+        ],
+        [
+          "Mayo(호흡 일반)"
+        ]
+      ],
+      "cautions": [
+        [
+          "국민체력100 Tip"
+        ],
+        [
+          "Mayo(호흡 일반)"
+        ]
+      ]
+    },
+    "reviewNotes": [
+      "초기 계획의 ‘덤벨 숄더 프레스’는 국민체력100 공식 영상이 없어 머신 숄더 프레스로 바꿈.",
+      "머신 전용 단계별 문서(ACE 등)를 찾지 못해 국민체력100 자막과 Mayo의 일반 호흡 안내만 사용함. 시트 높이 조절 등 추가 설명은 검토자와 출처 확보 후 보완."
+    ],
+    "history": [
+      {
+        "date": "2026-10-21",
+        "change": "초안 작성",
+        "by": "Claude Code"
+      }
+    ],
+    "withdrawnReason": null
+  }
+}

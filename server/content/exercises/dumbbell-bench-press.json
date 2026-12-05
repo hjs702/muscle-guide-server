@@ -1,0 +1,157 @@
+{
+  "id": "dumbbell-bench-press",
+  "status": "published",
+  "public": {
+    "name": "덤벨 벤치프레스",
+    "aliases": [
+      "누워서 덤벨 들어올리기",
+      "덤벨 프레스",
+      "덤벨 체스트 프레스",
+      "Dumbbell Bench Press",
+      "Dumbbell Chest Press"
+    ],
+    "muscleGroup": "chest",
+    "primaryEquipment": "dumbbell",
+    "requiredEquipment": [
+      "덤벨",
+      "플랫 벤치"
+    ],
+    "summary": "평평한 벤치에 누워 양손의 덤벨을 가슴 위로 밀어 올리는 운동",
+    "steps": [
+      {
+        "title": "벤치에 눕기",
+        "body": "덤벨을 양손에 하나씩 들고 평평한 벤치에 눕습니다. 발바닥은 바닥에 붙입니다."
+      },
+      {
+        "title": "시작 자세 잡기",
+        "body": "덤벨이 가슴 옆에 오도록 하고 팔꿈치를 90도 정도로 굽힙니다."
+      },
+      {
+        "title": "밀어 올리기",
+        "body": "숨을 내쉬면서 가슴에 힘을 준다는 느낌으로 천천히 팔꿈치를 펴서 덤벨을 들어 올립니다."
+      },
+      {
+        "title": "내리기",
+        "body": "숨을 들이마시면서 덤벨을 천천히 시작 자세로 내립니다."
+      }
+    ],
+    "cautions": [
+      "덤벨을 내릴 때 팔꿈치가 몸통보다 아래로 처지지 않게 합니다.",
+      "머리·어깨·엉덩이는 벤치에, 발은 바닥에 붙인 채 허리를 젖히지 않습니다.",
+      "손목이 앞뒤로 꺾이지 않게 팔과 일직선으로 유지합니다.",
+      "무거운 무게를 다룰 때는 옆에서 도와줄 보조자(스포터)와 함께 합니다."
+    ],
+    "thumbnail": {
+      "src": "/media/dumbbell-bench-press/thumb.webp",
+      "alt": "벤치에 누워 덤벨을 가슴 위로 들어 올린 모습"
+    },
+    "media": [
+      {
+        "type": "image",
+        "role": "start",
+        "src": "/media/dumbbell-bench-press/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "벤치에 누워 팔꿈치를 굽히고 덤벨을 가슴 옆에 둔 모습",
+        "caption": "시작 자세: 팔꿈치를 90도 정도로 굽혀 덤벨을 가슴 옆에 둡니다.",
+        "order": 1
+      },
+      {
+        "type": "image",
+        "role": "end",
+        "src": "/media/dumbbell-bench-press/end.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "벤치에 누워 팔을 펴서 덤벨을 가슴 위로 들어 올린 모습",
+        "caption": "끝 자세: 팔꿈치를 펴서 덤벨을 가슴 위로 들어 올립니다.",
+        "order": 2
+      },
+      {
+        "type": "video",
+        "role": "demo",
+        "src": "/media/dumbbell-bench-press/demo.mp4",
+        "poster": "/media/dumbbell-bench-press/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "국민체력100 ‘누워서 덤벨 들어올리기’ 시연 영상",
+        "caption": "국민체력100 시연 영상(약 1분, 소리 있음). 화면 자막으로 수행 순서와 Tip이 나옵니다.",
+        "order": 3
+      }
+    ],
+    "sources": [
+      {
+        "title": "국민체력100 운동처방 동영상 ‘누워서 덤벨 들어올리기’",
+        "publisher": "국민체육진흥공단",
+        "url": "https://www.youtube.com/watch?v=ScZjYBhtk6U",
+        "usedFor": "수행 순서, 팔꿈치 각도 주의사항(영상 자막), 시작·끝 자세 이미지, 동작 영상",
+        "license": "공공누리 제1유형(출처표시)"
+      },
+      {
+        "title": "Chest Press (dumbbell)",
+        "publisher": "American Council on Exercise(ACE) Exercise Library",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/19/chest-press/",
+        "usedFor": "호흡, 벤치 접촉 유지와 허리, 손목 정렬, 보조자"
+      },
+      {
+        "title": "Video: Chest press with dumbbell",
+        "publisher": "Mayo Clinic",
+        "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/chest-press/vid-20084677",
+        "usedFor": "팔꿈치를 몸통보다 낮게 내리지 않기"
+      }
+    ],
+    "reviewedAt": "2026-12-05"
+  },
+  "internal": {
+    "author": "Claude Code(AI) 초안",
+    "reviewer": "한재성",
+    "usageBasis": [
+      "국민체력100 영상·영상 갈무리 이미지: 영상 종료 화면과 공공데이터포털(15108846) 이용허락범위에 공공누리 제1유형(출처표시, 변경 허용) 명시. 원본 0AUDLJ08S_00222.mp4를 960px로 다시 인코딩하고 49.5초·48.0초 장면을 잘라 사용.",
+      "ACE·Mayo Clinic: 저작권 보호 자료. 문장을 옮기지 않고 사실 정보만 참고해 새로 작성하고 출처를 표시함."
+    ],
+    "basis": {
+      "steps": [
+        [
+          "국민체력100 1단계",
+          "ACE Step 1"
+        ],
+        [
+          "국민체력100 1단계"
+        ],
+        [
+          "국민체력100 2단계",
+          "ACE Step 4(호흡)"
+        ],
+        [
+          "ACE Step 3(호흡·속도)"
+        ]
+      ],
+      "cautions": [
+        [
+          "국민체력100 1단계",
+          "Mayo"
+        ],
+        [
+          "ACE Step 2~4"
+        ],
+        [
+          "ACE Step 2"
+        ],
+        [
+          "ACE 안전 안내"
+        ]
+      ]
+    },
+    "reviewNotes": [
+      "ACE는 덤벨을 가슴에 가볍게 닿을 때까지 내리라고 안내하지만, 국민체력100·Mayo는 팔꿈치가 몸통보다 내려가지 않게 안내함. 국민체력100 기준을 따르고 ACE의 내림 깊이는 쓰지 않음.",
+      "국민체력100 Tip(덤벨은 균형감각 향상에도 좋다)은 효과 표현이라 한 줄 설명·주의사항에 쓰지 않음."
+    ],
+    "history": [
+      {
+        "date": "2026-10-21",
+        "change": "초안 작성",
+        "by": "Claude Code"
+      }
+    ],
+    "withdrawnReason": null
+  }
+}

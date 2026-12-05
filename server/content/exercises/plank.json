@@ -1,0 +1,147 @@
+{
+  "id": "plank",
+  "status": "published",
+  "public": {
+    "name": "플랭크",
+    "aliases": [
+      "엎드려 버티기",
+      "프론트 플랭크",
+      "Plank",
+      "Front Plank"
+    ],
+    "muscleGroup": "abs",
+    "primaryEquipment": "bodyweight",
+    "requiredEquipment": [
+      "운동 매트"
+    ],
+    "summary": "팔꿈치와 발끝으로 몸을 받쳐 일직선 자세로 버티는 운동",
+    "steps": [
+      {
+        "title": "엎드리기",
+        "body": "매트에 팔꿈치와 무릎을 대고 엎드립니다. 팔꿈치는 어깨 바로 아래에 둡니다."
+      },
+      {
+        "title": "버티기",
+        "body": "무릎을 떼고 몸을 곧게 정렬해 팔꿈치와 발끝으로 버팁니다."
+      },
+      {
+        "title": "유지하기",
+        "body": "숨을 멈추지 말고 쉬면서 정해 둔 시간 동안 자세를 유지합니다."
+      },
+      {
+        "title": "내려오기",
+        "body": "몸을 곧게 유지한 채 천천히 매트에 내려와 쉽니다."
+      }
+    ],
+    "cautions": [
+      "턱을 당겨 목을 몸과 일직선으로 유지합니다.",
+      "허리가 밑으로 처지지 않게 하고, 엉덩이가 위로 솟지 않게 합니다.",
+      "어깨를 귀 쪽으로 으쓱하지 않습니다.",
+      "동작 중 허리에 통증이 있으면 바로 멈추고 의사와 상담합니다."
+    ],
+    "thumbnail": {
+      "src": "/media/plank/thumb.webp",
+      "alt": "매트에서 팔꿈치와 발끝으로 몸을 일직선으로 받친 모습"
+    },
+    "media": [
+      {
+        "type": "image",
+        "role": "start",
+        "src": "/media/plank/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "매트에 팔꿈치와 무릎을 대고 엎드린 모습",
+        "caption": "시작 자세: 팔꿈치와 무릎을 대고 엎드립니다.",
+        "order": 1
+      },
+      {
+        "type": "image",
+        "role": "end",
+        "src": "/media/plank/end.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "무릎을 떼고 팔꿈치와 발끝으로 몸을 곧게 버틴 모습",
+        "caption": "버티는 자세: 무릎을 떼고 머리부터 발끝까지 곧게 버팁니다.",
+        "order": 2
+      },
+      {
+        "type": "video",
+        "role": "demo",
+        "src": "/media/plank/demo.mp4",
+        "poster": "/media/plank/start.webp",
+        "width": 960,
+        "height": 540,
+        "alt": "국민체력100 ‘엎드려 버티기’ 시연 영상",
+        "caption": "국민체력100 시연 영상(약 1분, 소리 있음). 끝부분에 팔을 펴고 버티거나 몸을 돌리는 응용 동작이 나옵니다.",
+        "order": 3
+      }
+    ],
+    "sources": [
+      {
+        "title": "국민체력100 운동처방 동영상 ‘엎드려 버티기’",
+        "publisher": "국민체육진흥공단",
+        "url": "https://www.youtube.com/watch?v=wCUWN9pYWHs",
+        "usedFor": "수행 순서, 목 정렬과 허리 주의사항(영상 자막), 시작·버티는 자세 이미지, 동작 영상",
+        "license": "공공누리 제1유형(출처표시)"
+      },
+      {
+        "title": "Front Plank",
+        "publisher": "American Council on Exercise(ACE) Exercise Library",
+        "url": "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/",
+        "usedFor": "팔꿈치 위치, 호흡, 내려오기, 엉덩이·어깨 주의사항, 통증 시 중단"
+      }
+    ],
+    "reviewedAt": "2026-12-05"
+  },
+  "internal": {
+    "author": "Claude Code(AI) 초안",
+    "reviewer": "한재성",
+    "usageBasis": [
+      "국민체력100 영상·영상 갈무리 이미지: 공공누리 제1유형(출처표시, 변경 허용). 원본 0AUDLJ08S_00236.mp4를 다시 인코딩하고 19.5초·6.0초 장면을 잘라 사용.",
+      "ACE: 저작권 보호 자료. 사실 정보만 참고해 새로 작성."
+    ],
+    "basis": {
+      "steps": [
+        [
+          "국민체력100 1단계",
+          "ACE Step 1"
+        ],
+        [
+          "국민체력100 2단계"
+        ],
+        [
+          "ACE Step 2"
+        ],
+        [
+          "ACE Step 3"
+        ]
+      ],
+      "cautions": [
+        [
+          "국민체력100 Tip"
+        ],
+        [
+          "국민체력100 Tip",
+          "ACE Step 2"
+        ],
+        [
+          "ACE Step 2"
+        ],
+        [
+          "ACE 안내"
+        ]
+      ]
+    },
+    "reviewNotes": [
+      "유지 시간은 국민체력100 자막에 없고 ACE는 ‘5초 이상’만 제시. 개인별 시간은 서비스 범위 밖이라 ‘정해 둔 시간’으로만 씀."
+    ],
+    "history": [
+      {
+        "date": "2026-10-21",
+        "change": "초안 작성",
+        "by": "Claude Code"
+      }
+    ],
+    "withdrawnReason": null
+  }
+}

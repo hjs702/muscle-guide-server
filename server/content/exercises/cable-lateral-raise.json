@@ -1,0 +1,95 @@
+{
+  "id": "cable-lateral-raise",
+  "status": "published",
+  "public": {
+    "name": "케이블 사이드 레터럴 레이즈",
+    "aliases": [
+      "케이블 레터럴 레이즈",
+      "케이블 사이드 레이즈",
+      "Cable Lateral Raise"
+    ],
+    "muscleGroup": "shoulders",
+    "primaryEquipment": "cable",
+    "requiredEquipment": [
+      "케이블 머신",
+      "싱글 손잡이"
+    ],
+    "summary": "낮은 케이블을 옆으로 들어 올려 어깨 측면 삼각근을 자극하는 운동",
+    "steps": [
+      {
+        "title": "케이블 설정",
+        "body": "케이블을 가장 낮은 위치에 두고 한 손으로 손잡이를 잡습니다."
+      },
+      {
+        "title": "몸 위치",
+        "body": "케이블 기구의 반대쪽 어깨가 기구를 향하도록 서고 몸통을 단단히 고정합니다."
+      },
+      {
+        "title": "팔 들어 올리기",
+        "body": "팔꿈치를 약간 굽힌 상태로 팔을 옆으로 들어 어깨 높이 부근까지 올립니다."
+      },
+      {
+        "title": "천천히 내리기",
+        "body": "케이블 장력을 유지하며 팔을 시작 위치로 천천히 내립니다."
+      }
+    ],
+    "cautions": [
+      "몸통을 기울이거나 흔들어 반동을 만들지 않습니다.",
+      "어깨가 으쓱 올라가지 않도록 합니다.",
+      "통증이 없는 범위에서 팔을 들어 올리고 과도한 중량을 피합니다."
+    ],
+    "thumbnail": {
+      "src": "https://i.ytimg.com/vi/goVyitDXa5o/hqdefault.jpg",
+      "alt": "케이블 사이드 레터럴 레이즈 시연 영상 대표 썸네일"
+    },
+    "media": [
+      {
+        "type": "video",
+        "provider": "youtube",
+        "videoId": "goVyitDXa5o",
+        "src": "https://www.youtube-nocookie.com/embed/goVyitDXa5o",
+        "alt": "케이블 사이드 레터럴 레이즈 운동 시연 영상",
+        "caption": "Catalyst Athletics · Cable Lateral Raise (YouTube 원본 삽입 영상)",
+        "width": 960,
+        "height": 540,
+        "order": 1
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cable Lateral Raise",
+        "publisher": "Catalyst Athletics",
+        "url": "https://www.catalystathletics.com/exercise/811/Cable-Lateral-Raise/",
+        "usedFor": "운동 동작 시연 참고. 영상은 원본 YouTube 삽입 플레이어로 표시하며 파일을 다운로드하거나 재업로드하지 않음.",
+        "usageNote": "YouTube 공식 삽입 플레이어 사용(파일 재업로드 없음; 영상별 삽입 허용 여부 확인 필요)"
+      }
+    ],
+    "reviewedAt": "2026-12-05"
+  },
+  "internal": {
+    "author": "ChatGPT 초안",
+    "reviewer": "한재성",
+    "usageBasis": [
+      "YouTube 원본 영상의 공식 임베드 플레이어 사용을 전제로 구성. 영상 파일 다운로드·복제·재업로드 없음. 개별 영상의 삽입 허용 여부, 공개 상태 및 제작자 권리 조건은 배포 전 재확인 필요."
+    ],
+    "basis": {
+      "steps": [
+        "독립 작성한 한국어 요약 초안; 영상 시연을 참고"
+      ],
+      "cautions": [
+        "독립 작성한 안전 안내 초안"
+      ]
+    },
+    "reviewNotes": [
+      "운동 설명은 교육용 초안이며 전문 트레이너의 검토 전 상태. 영상 동작과 운동 이름의 정확한 일치 및 외부 삽입 재생은 실제 배포 환경에서 확인할 것."
+    ],
+    "history": [
+      {
+        "date": "2026-12-05",
+        "change": "24종목 운동 데이터 및 YouTube 임베드 메타데이터 초안 추가",
+        "by": "ChatGPT"
+      }
+    ],
+    "withdrawnReason": null
+  }
+}
